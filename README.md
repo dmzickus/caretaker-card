@@ -17,4 +17,4 @@ type: custom:caretaker-card
 Options (all optional): `title`, `status_entity` (default `sensor.caretaker_status`),
 `score_entity` (default `sensor.health_check_score`), `app_path`.
 
-The sensors come from the HA Health Check app (0.9.1+). Without it the card shows "Not set up".
+The sensors come from the HA Health Check app (0.9.1 or newer). Without it the card shows "Not set up".
